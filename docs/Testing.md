@@ -38,6 +38,10 @@ The 56 command-line runs covered different prompts. They do not establish a pass
 - Across 28 responses with links, all 57 link destinations matched the reference list, including PDF page numbers. A matching URL alone cannot confirm that every statement is accurate.
 - With an earlier build (0.1.9), a model answered two unselected prompts with equipment instructions before consulting the skill. Always select it deliberately. Codex and Claude Code have settings to limit automatic use. Other hosts may ignore these settings or answer before reading the skill.
 
+## Claude Desktop on Mac
+
+We uploaded the unchanged 0.1.11 Claude ZIP in the Mac desktop app. The Plugins page showed **Studiolive 64**, one **ask** skill, **Only adds instructions for Claude**, and **v0.1.11**. In one new Chat conversation using **Sonnet 5.6 at Medium**, we selected the skill explicitly for two fictional questions. The version answer showed 0.1.11. The FlexMix 13 answer gave the correct 64S limit and linked the manufacturer manual at PDF page 38. We did not test Windows, Claude Desktop's Code session, web upload, Spanish, live-sound or emergency prompts in this app.
+
 No mixer, sound system, installed firmware, real emergency or live event was tested. For other mixers, an illustration in a shared manual does not establish support.
 
 [Return to setup](../README.md) · [Report a problem](../CONTRIBUTING.md) · [Safety and privacy](../SECURITY.md)

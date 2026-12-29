@@ -12,6 +12,7 @@ body:
       label: Which app did you try?
       options:
         - ChatGPT
+        - Claude desktop Chat or web
         - Claude Code
         - Another app with Agent Skills
     validations:
