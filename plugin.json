@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "studiolive-64-plugin",
+  "version": "0.1.11",
+  "description": "Independent beta for the PreSonus StudioLive 64S. Practice with fictional examples at home in English or Spanish. Includes manual links. No connection to a mixer. Never use it to run sound, adjust equipment or deal with emergencies.",
+  "author": {
+    "name": "solracnyc"
+  },
+  "license": "LicenseRef-Beta-Evaluation",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "StudioLive 64 Plugin",
+        "shortDescription": "For the PreSonus StudioLive 64S · Independent beta",
+        "longDescription": "Independent beta for the PreSonus StudioLive 64S. Practice with fictional examples at home in English or Spanish. Includes manual links. No connection to a mixer. Never use it to run sound, adjust equipment or deal with emergencies. No external services or tools are included. Keep personal details out of chat. Your AI provider processes your messages under the settings for your account.",
+        "developerName": "solracnyc",
+        "brandColor": "#006957",
+        "defaultPrompt": [
+          "For practice at home, can FlexMix 13 be a Matrix on a 64S?",
+          "Para practicar en casa, ¿puedo usar FlexMix 13 como matriz en la 64S?",
+          "Show the plugin version and welcome."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+name: Beta feedback
+description: Report a setup problem or suggest a correction using a made-up example.
+title: "[Beta] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not attach files, private details, security findings, photos, or logs. For security concerns, see SECURITY.md.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Which app did you try?
+      options:
+        - ChatGPT
+        - Claude Code
+        - Another app with Agent Skills
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version and language
+      placeholder: "0.1.11, English (or version missing)"
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What was unclear or wrong?
+      description: Use a made-up question and summarize what you expected.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Manual title, edition and page if applicable
