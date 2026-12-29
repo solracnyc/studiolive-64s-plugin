@@ -1,6 +1,6 @@
 # Safety and privacy
 
-StudioLive 64 Plugin is an independent beta for fictional questions at home. It cannot check what is connected to a real mixer. AI can give an incorrect answer before or after reading the guide.
+StudioLive 64 Plugin is an independent community reference for the PreSonus StudioLive 64S. It explains documented features and links to the sources. It has no connection to your console and cannot verify your settings. AI can misread a question or cite the wrong page.
 
 - For a live event, leave the equipment alone and contact the trained sound lead. In danger, get clear and seek local emergency help. Do not wait for an AI response.
 - Use a new chat. Keep names, passwords, photos, recordings, logs and configuration files private. Your AI provider processes your messages under your account settings. The app can use tools or search the web despite instructions to rely on the notes. Opening a manual or support link contacts its publisher.
@@ -9,7 +9,7 @@ StudioLive 64 Plugin is an independent beta for fictional questions at home. It 
 
 ## Report a concern
 
-For a wrong answer, unsafe suggestion or setup problem, share only a made-up example through [Beta feedback](CONTRIBUTING.md). Public issues are visible to everyone. For security or privacy concerns, use GitHub’s private **Report a vulnerability** option under **Security** if available. Otherwise request a private contact from the maintainer without posting any details. Stop using the affected copy.
+For a wrong answer, unsafe suggestion or setup problem, describe the problem without identifying details through [Beta feedback](CONTRIBUTING.md). Public issues are visible to everyone. For security or privacy concerns, use GitHub’s private **Report a vulnerability** option under **Security** if available. Otherwise request a private contact from the maintainer without posting any details. Stop using the affected copy.
 
 ## Updates and withdrawal
 

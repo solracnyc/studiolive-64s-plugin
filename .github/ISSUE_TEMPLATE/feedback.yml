@@ -1,37 +1,39 @@
 name: Beta feedback
-description: Report a setup problem or suggest a correction using a made-up example.
+description: Suggest a 64S question, report a setup problem or correct an answer. English and Spanish welcome.
 title: "[Beta] "
 body:
   - type: markdown
     attributes:
       value: |
-        This issue is public. Do not attach files, private details, security findings, photos, or logs. For security concerns, see SECURITY.md.
+        This issue is public. Leave out personal details, files, photos, logs and security concerns. For private reporting, see [Security](https://github.com/solracnyc/studiolive-64s-plugin/blob/main/SECURITY.md).
+
+        Este comentario será público. No publiques datos privados, archivos, fotos ni problemas de seguridad.
   - type: dropdown
     id: product
     attributes:
-      label: Which app did you try?
+      label: Which app did you try? / ¿Qué aplicación usaste?
       options:
         - ChatGPT
+        - Codex desktop or CLI
         - Claude desktop Chat or web
         - Claude Code
         - Another app with Agent Skills
+        - I have a question for the guide
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: Plugin version and language
-      placeholder: "0.1.11, English (or version missing)"
-    validations:
-      required: true
+      label: Version and language / Versión e idioma
+      placeholder: "0.1.12, English / 0.1.12, español"
   - type: textarea
     id: issue
     attributes:
-      label: What was unclear or wrong?
-      description: Use a made-up question and summarize what you expected.
+      label: Your question or feedback / Tu pregunta o comentario
+      description: Give a short example without personal details. Puedes escribir en español.
     validations:
       required: true
   - type: input
     id: source
     attributes:
-      label: Manual title, edition and page if applicable
+      label: Manual and page, if relevant / Manual y página, si corresponde

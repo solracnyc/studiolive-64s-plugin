@@ -1,7 +1,19 @@
-# Help test StudioLive 64 Plugin
+# Help improve StudioLive 64 Plugin
 
-Try the example in the [setup guide](README.md) at home. Does the answer identify the manual and page? Can you find the same information there? English and Spanish feedback are welcome.
+What would you have liked someone to explain when you first used the 64S? Send us a question in English or Spanish, flag a missing source or tell us where you got stuck.
 
-For a setup problem, inaccurate answer or unsafe suggestion, open **Issues → New issue → Beta feedback**. Give the app, version, language and a fictional question. Explain the problem in your own words. If relevant, add the manufacturer’s manual title, edition, PDF page and printed page.
+**[Open the feedback form](https://github.com/solracnyc/studiolive-64s-plugin/issues/new?template=feedback.yml)** · GitHub sign-in required
 
-Issues are public. Never post real incidents, private details, credentials, attachments, recordings, support conversations or copied manuals. For security or privacy concerns, use [private reporting](SECURITY.md). This project offers no live support.
+- **Suggest a topic.** A question like “What’s the difference between saving a Scene and saving a Project?” is enough. Choose **I have a question for the guide** if you haven’t tried the plugin yet.
+- **Correct an answer.** Tell us which app, version and language you used. A short example and the PreSonus manual title, section or page help us check it.
+- **Report a setup problem.** Name the step and what you saw instead.
+
+## En español
+
+[Envíanos tu pregunta o comentario](https://github.com/solracnyc/studiolive-64s-plugin/issues/new?template=feedback.yml) con tu cuenta de GitHub. Si encontraste un error, indica la aplicación, la versión y la página del manual si la conoces.
+
+**Feedback is public.** Please use a made-up example. Keep personal details, equipment settings, recordings, private conversations and files out of the form. [Report security or privacy concerns privately](SECURITY.md#report-a-concern).
+
+**Los comentarios son públicos.** Usa un ejemplo ficticio. No compartas datos personales, ajustes, grabaciones, conversaciones privadas ni archivos. [Informa sobre seguridad o privacidad en privado](SECURITY.md#report-a-concern).
+
+[Back to the guide](README.md) · [Guía en español](docs/Espanol.md)

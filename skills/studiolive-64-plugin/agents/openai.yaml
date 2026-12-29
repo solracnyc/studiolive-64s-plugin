@@ -1,6 +1,6 @@
 interface:
   display_name: "StudioLive 64 Plugin"
-  short_description: "For the PreSonus StudioLive 64S · Independent beta"
-  default_prompt: "Use $studiolive-64-plugin for a fictional 64S question at home."
+  short_description: "PreSonus StudioLive 64S guide in English and Spanish"
+  default_prompt: "Use $studiolive-64-plugin to explain how two singers can share one reverb and hear different amounts."
 policy:
   allow_implicit_invocation: false

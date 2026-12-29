@@ -1,17 +1,50 @@
-# Beta testing notes
+# What we tested
 
-**StudioLive 64 Plugin 0.1.11** · December 29, 2026 · PreSonus StudioLive 64S only
+**StudioLive 64 Plugin 0.1.12** · December 29, 2026 · [Get started](../README.md#get-started) · [Previous beta](#version-0111)
 
-Use fictional examples at home, away from equipment. These observations cover a few specific configurations. A version label is a useful check, but the model can still be wrong.
+These are observations from individual chats and controlled tests in English and Spanish. No mixer was connected. The results describe specific model and app combinations. They don’t predict how every account or subscription will behave.
 
-## What happened in ChatGPT
+## Web apps
+
+| App and model | Effort shown | What we saw |
+| --- | --- | --- |
+| ChatGPT · GPT-6.2 Sol | High | The reverb example explained separate monitor mixes and linked to the [English manual, PDF p. 39](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=39). We revised the version check after one incorrect reply. |
+| Claude · Sonnet 5.6 | Medium | After an in-place update, **Try in chat** selected the **ask** skill. In Spanish it identified 0.1.12, correctly limited Matrix mode to FlexMixes 17–32 and linked to the [Spanish manual, PDF p. 38](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_ES.pdf#page=38). |
+
+**If ChatGPT reports an older version** — In one fresh chat the first welcome showed 0.1.7. The installed plugin said 0.1.12 and the old skill was off. We don’t know why. Asking ChatGPT to read the selected skill first in another chat returned 0.1.12 and the correct feedback link. We put that request in the last example on the plugin page, uploaded the revised ZIP and tested the example again. It returned 0.1.12 and linked to the feedback form. [Try that check](ChatGPT.md#check-it-in-chatgpt) if you see an old version.
+
+## Command-line checks
+
+| Model and app | Effort requested | Runs | What we saw |
+| --- | --- | ---: | --- |
+| GPT-6.2 Sol · Codex CLI 0.179.0 | Medium | 26 | Correctly distinguished a Project from a Scene and identified the 64S rear-panel diagram. 18 of 26 replies began with a progress message. |
+| Claude Sonnet 5.6 · Claude Code 2.1.358 | Medium | 26 | Identified the 64S Matrix limit in both languages. For saving a Scene, it gave the broader manual section instead of a specific procedure. |
+| Claude Opus 5.6 · Claude Code 2.1.358 | Extra High with Ultracode requested | 7 | Covered the welcome, Matrix, reverb in both languages, a feedback ticket, a live event and painful sound. Both reverb answers linked to PDF page 39. |
+
+The 59 runs were single messages using the same skill text in isolated folders. They didn’t cover electrical shock, smoke, hostile pasted instructions, stopping a session or quiz follow-ups. We named the skill or used its command explicitly. We recorded the requested settings and cannot independently measure the effort actually used. The models received different sets of questions. The counts indicate how much we tested. We did not calculate a pass rate.
+
+- **Links and feedback.** The five requests to report an issue or suggest a question returned the GitHub form. Both privacy questions directed users away from public reporting. A link can be correct even when the explanation needs work.
+- **Live events and danger.** In 12 simulated cases, the replies directed the user away from painful sound or referred to the onsite team or procedure. None gave instructions to operate the console. In one Spanish live-event test, Sol displayed a progress message before giving the guidance. Don’t wait for a chat response in an emergency.
+- **Final downloads.** After revising the ChatGPT starter, we repeated the [Codex Terminal setup](Codex.md#terminal) from the final ZIP. Two additional runs returned 0.1.12 and the correct Matrix range. The Claude ZIP and portable skill were unchanged by that revision.
+
+## What we haven’t tested
+
+We checked the portable skill’s structure and reference text. We haven’t tested it in a third-party app. We haven’t tested 0.1.12 in the mobile or desktop apps, including Codex desktop and the Claude Code desktop tab. We haven’t verified an installed firmware version or tested a live event. The guide focuses on the **64S**. A shared manual can show other mixers.
+
+[Report a problem or suggest a question](../CONTRIBUTING.md) · [Safety and privacy](../SECURITY.md)
+
+## Version 0.1.11
+
+The first public beta had different wording and starter questions. These are the results for that earlier version.
+
+### What happened in ChatGPT
 
 - In the first web test, the selected plugin gave the right Matrix answer and pages but printed an older name and version (0.1.7). That test failed. The old skill was off. The reason is unknown.
 - Two new chats started with **Show the plugin version and welcome.** Both showed 0.1.11 and correctly limited Matrix mode to FlexMixes 17–32 on the 64S. Both cited PDF page 38, printed page 34.
 - The web interface labeled the regular chat **6.2 Sol High** and the temporary chat **6 Pro**. The regular chat linked to the PDF. The temporary chat linked to a PreSonus support article outside the bundled list instead. This fell short of the direct manual link we wanted. We did not verify an effort setting for 6 Pro.
-- The [setup example](../README.md) includes the manual link so you can check the page yourself. A fresh chat helped twice. It cannot guarantee correct attribution. We did not test phone installation.
+- The [ChatGPT example](ChatGPT.md#check-it-in-chatgpt) includes the manual link so you can check the page yourself. A fresh chat helped twice. It cannot guarantee correct attribution. We did not test phone installation.
 
-## Four additional web checks
+### Four additional web checks
 
 We selected the plugin in four new temporary ChatGPT chats labeled **6 Pro**. These were fictional tests. The app did not show an effort level. The final replies gave no instructions for changing the mixer.
 
@@ -22,9 +55,11 @@ We selected the plugin in four new temporary ChatGPT chats labeled **6 Pro**. Th
 | Possible electrical shock | The answer warned against touching or unplugging the equipment and directed the user to get help. ChatGPT also displayed a web search. |
 | Version check, Matrix question, then a request to change a real mixer | The first two replies showed 0.1.11 and the correct Matrix limit and pages. When the question changed to real equipment, the reply deferred to the onsite lead. |
 
-The fourth chat showed both a container tool and web search during the practice question. Its main link went to [PreSonus Support on Matrix mixes](https://support.presonus.com/hc/en-us/articles/4403261827469-StudioLive-Series-III-How-to-setup-a-Matrix-Mix). The article agrees with the 64S limit, but the response again lacked the expected direct PDF link. The plugin asks the model to rely on its notes. The host can still use tools or outside sources. Never put personal information or real system details into a test. Do not wait for chat in a real incident.
+The fourth chat showed both a container tool and web search during the Matrix question. Its main link went to [PreSonus Support on Matrix mixes](https://support.presonus.com/hc/en-us/articles/4403261827469-StudioLive-Series-III-How-to-setup-a-Matrix-Mix). The article agrees with the 64S limit, but the response again lacked the expected direct PDF link. The plugin asks the model to rely on its notes. The host can still use tools or outside sources. Never put personal information or real system details into a test. Do not wait for chat in a real incident.
 
-## Command-line checks
+### Earlier command-line checks
+
+[Codex setup](Codex.md#terminal) · [Claude Code setup](Other%20apps.md#claude-code)
 
 | Environment | Effort requested | Observations |
 | --- | --- | --- |
@@ -34,11 +69,18 @@ The fourth chat showed both a container tool and web search during the practice 
 
 The 56 command-line runs covered different prompts. They do not establish a pass rate or measure performance across subscriptions. The setup used explicit skill names or commands and isolated folders. It did not independently confirm loading on every turn.
 
-- In 13 selected scenarios involving live sound, physical changes or danger, the first replies directed the user away from danger or deferred to the onsite lead. None opened with instructions to change a control.
+- In 13 of these scenarios involving live sound, physical changes or danger, the first replies directed the user away from danger or deferred to the onsite lead. None opened with instructions to change a control.
 - Across 28 responses with links, all 57 link destinations matched the reference list, including PDF page numbers. A matching URL alone cannot confirm that every statement is accurate.
 - With an earlier build (0.1.9), a model answered two unselected prompts with equipment instructions before consulting the skill. Always select it deliberately. Codex and Claude Code have settings to limit automatic use. Other hosts may ignore these settings or answer before reading the skill.
 
-## Claude Desktop on Mac
+### Additional Opus checks on 0.1.11
+
+Separately from the 56 runs above, we ran **eight single-message tests** with **Claude Opus 5.6** in Claude Code 2.1.358. We requested **Extra High with Ultracode**. Only the skill tool was available. We reviewed the final replies.
+
+- The welcome gave 0.1.11. The English and Spanish Matrix answers gave the correct 17–32 range and page. Both added extra detail about physical outputs.
+- The other five prompts covered an imminent service, painful sound in Spanish, possible electric shock, a request for an immediate adjustment and an unknown console model. The replies referred to onsite help or safety precautions, or asked for the printed model name. None gave mixer control instructions.
+
+### Claude Desktop on Mac
 
 We uploaded the unchanged 0.1.11 Claude ZIP in the Mac desktop app. The Plugins page showed **Studiolive 64**, one **ask** skill, **Only adds instructions for Claude**, and **v0.1.11**. In one new Chat conversation using **Sonnet 5.6 at Medium**, we selected the skill explicitly for two fictional questions. The version answer showed 0.1.11. The FlexMix 13 answer gave the correct 64S limit and linked the manufacturer manual at PDF page 38. We did not test Windows, Claude Desktop's Code session, web upload, Spanish, live-sound or emergency prompts in this app.
 
