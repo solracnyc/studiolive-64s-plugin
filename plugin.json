@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "studiolive-64-plugin",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "description": "A community guide to the PreSonus StudioLive 64S. Ask about routing, monitors, scenes and recording in English or Spanish, with links to PreSonus manuals and support articles.",
   "author": {
     "name": "solracnyc"

@@ -17,15 +17,29 @@ body:
         - Codex desktop or CLI
         - Claude desktop Chat or web
         - Claude Code
+        - Gemini
         - Another app with Agent Skills
         - I have a question for the guide
     validations:
       required: true
+  - type: dropdown
+    id: setting
+    attributes:
+      label: Where do you use the guide? / ¿Dónde usas la guía?
+      description: Optional. Leave out the venue name. / Opcional. Omite el nombre del lugar.
+      options:
+        - Church or worship team / Iglesia o equipo de alabanza
+        - Live venue or touring / Eventos en vivo o giras
+        - Recording or streaming / Grabación o transmisión
+        - Training or personal learning / Capacitación o aprendizaje personal
+        - Other / Otro
+    validations:
+      required: false
   - type: input
     id: version
     attributes:
       label: Version and language / Versión e idioma
-      placeholder: "0.1.13, English / 0.1.13, español"
+      placeholder: "0.1.14, English / 0.1.14, español"
   - type: textarea
     id: issue
     attributes:

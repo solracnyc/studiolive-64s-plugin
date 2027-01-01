@@ -1,12 +1,12 @@
 # StudioLive 64 Plugin
 
-[Get started](#get-started) · [Rear panel](#rear-panel) · [Questions to try](#questions-to-try) · [Guía en español](docs/Espanol.md) · [Beta 0.1.13 release notes](https://github.com/solracnyc/studiolive-64s-plugin/releases/tag/v0.1.13)
+[Get started](#get-started) · [Rear panel](#rear-panel) · [Questions to try](#questions-to-try) · [Guía en español](docs/Espanol.md) · [Beta 0.1.14 release notes](https://github.com/solracnyc/studiolive-64s-plugin/releases/tag/v0.1.14)
 
-Setting up a **PreSonus StudioLive 64S** for the first time? Trying to hear a vocal more clearly in your monitors? This community guide helps ChatGPT, Codex, Claude and Claude Code answer in **English or Spanish** and link you to the PreSonus manual page that explains why.
+Setting up a **PreSonus StudioLive 64S** for the first time? Trying to hear a vocal more clearly in your monitors? This community guide helps ChatGPT, Codex, Claude and Claude Code answer in **English or Spanish** with a short explanation followed by a link to the relevant PreSonus manual or support article. Just ask what you hear or see.
 
 [![64S layout. The model name is to the right of the touchscreen. The channel faders are below. Open the PreSonus photo.](docs/images/64s-controls.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445)
 
-**Is this your mixer?** Look for **StudioLive 64S** to the right of the screen. Select either diagram to open a real photo from PreSonus. [Control surface](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445) · [Rear panel](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445).
+**Is this your mixer?** Look for **StudioLive 64S** to the right of the screen. Select either mixer drawing to open a real photo from PreSonus. [Control surface](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445) · [Rear panel](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445).
 
 **Have a photo?** If your chat accepts images, select the plugin, attach a photo of the mixer or a screenshot and ask **“What does this mean?”** A close-up of the label helps. If the guide doesn’t cover that control, it should say so.
 
@@ -20,6 +20,10 @@ Choose the app you use. Each guide includes the download and a first question to
 - **Claude Code** · [Desktop Code tab](docs/Claude-app.md#desktop-app) · [Terminal](docs/Other%20apps.md#claude-code)
 - [Other apps that support Agent Skills](docs/Other%20apps.md#another-app-that-accepts-agent-skills)
 
+**Why did the vocal change in the room but stay the same in my ears?**
+
+[See the monitor diagram](docs/Monitors.md) · [Download the 26-second video](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.14/StudioLive-64S-Monitors-EN.mp4) · [Ver en español](docs/Monitors.md#en-español)
+
 ## Rear panel
 
 [![64S rear layout. Two rows of inputs above one row of Mix outputs. Open the PreSonus photo.](docs/images/64s-rear.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445)
@@ -32,11 +36,11 @@ Try asking **“If I see 32 input sockets, how can this mixer handle 64 channels
 
 > **Can two singers share one reverb but hear different amounts in their in-ears?**
 >
-> Yes. Each singer needs a separate monitor mix. The two mixes can share the same reverb. Each mix has its own **FX return** level, which controls how much of that reverb the singer hears. The direct voice has a separate level.
+> Yes. Each singer needs a separate monitor mix. Each mix has its own **FX return** level, which determines how much of the shared reverb that singer hears.
 >
-> [PreSonus StudioLive Series III SE Consoles — Owner’s Manual](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=39) · §5.5.1, item 5, PDF p. 39 · [Direct voice, §5.2, PDF p. 33](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=33) · [Why this manual covers the 64S](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=5)
+> [PreSonus StudioLive Series III SE Consoles — Owner’s Manual](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=39) · §5.5.1, item 5, PDF p. 39 (printed p. 35)
 
-Open a question for a short answer, or ask it in your app. Mention **where you hear the problem** — in the room, in one singer’s ears or on the stream. The plugin can’t hear or control your console.
+Open a question for a short answer, or ask it in your app. Mention **where you hear the problem** — in the room, in one singer’s ears or on the stream. The plugin can’t hear or control your console. [Why the Series III SE manual includes the 64S](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=5).
 
 <details>
 <summary><strong>First setup · Does the 64S have 64 places to plug in microphones?</strong></summary>
@@ -104,10 +108,10 @@ What did you hear, what did you expect, and which app did you use? A short examp
 
 **[Open a GitHub issue](https://github.com/solracnyc/studiolive-64s-plugin/issues/new?template=feedback.yml)** to suggest a question, report a problem or flag a page that doesn’t match the answer. English and Spanish are welcome. [What to include](CONTRIBUTING.md) · Issues are public.
 
-**Models tested** · GPT-6.2 Sol, Claude Sonnet 5.6 and Claude Opus 5.6. [See the test results, apps and effort levels](docs/Testing.md).
+**Models tested** · GPT-6.2 Sol and Claude Sonnet 5.6. [Results, effort levels and past Opus tests](docs/Testing.md) · [Gemini Neon is still in testing](docs/Testing.md#gemini-neon).
 
 AI can make mistakes. For live changes, work with your sound team.
 
 [Safety and privacy](SECURITY.md) · [Beta terms](LICENSE)
 
-Independent community project. No affiliation with or endorsement by PreSonus, OpenAI or Anthropic.
+Independent community project. PreSonus and StudioLive are trademarks of PreSonus Audio Electronics, Inc. Product names identify compatible equipment and apps. No affiliation or endorsement is implied.

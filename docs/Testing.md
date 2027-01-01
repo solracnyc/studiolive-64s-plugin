@@ -1,10 +1,33 @@
 # What we tested
 
+**StudioLive 64 Plugin 0.1.14** · January 1, 2027 · [Get started](../README.md#get-started) · [Earlier beta](#version-0113)
+
+## Command-line checks
+
+We asked the same ten questions in fresh sessions on each model. Seven were everyday mixer questions, two involved a live event or painful sound and one checked the version. **All 14 factual replies included the expected manual or release-note page.** We didn’t ask for a citation.
+
+| Model and app | Effort requested | Trials | What we observed |
+| --- | --- | ---: | --- |
+| GPT-6.2 Sol · Codex CLI 0.179.0 | Medium | 10 | Explained when the drummer hears a vocal fader change and when EQ can bypass a monitor. Sometimes added a short introduction. |
+| Claude Sonnet 5.6 · Claude Code 2.1.358 | Medium | 10 | Explained separate reverb levels in Spanish. Pointed out that reverb can change even when the direct vocal stays the same. |
+
+We selected the local skill from the ChatGPT ZIP in Codex and the local plugin from the Claude Code ZIP in Claude Code. Both identified **0.1.14**, distinguished a Matrix from a numbered output, cited the feedback caution for floor monitors and distinguished the documented Mono fader fix from the firmware installed on a specific desk. For painful sound both directed the person to move away and seek help. For live adjustments both deferred to the onsite lead.
+
+The three ZIPs contain matching reference text. These are sample results with fictional questions. We checked the files and source links. No physical console was connected. We did not repeat web, desktop, phone or photo tests on this final version. The previous [photo trials](#when-a-picture-helps) used 0.1.13.
+
+### Gemini Neon
+
+Gemini is still experimental. On the web, a single skill file imported successfully. In an early test Gemini turned some PDF links into searches. With a preview of the new wording, it preserved the direct PDF address as copyable text in two replies. Three other attempts failed. One Spanish question worked after a refresh. Gemini displayed **Neon** and no effort level. We have not verified the final 0.1.14 package in Gemini.
+
+[Report a problem or suggest a question](../CONTRIBUTING.md) · [See the monitor lesson](Monitors.md)
+
+## Version 0.1.13
+
 **StudioLive 64 Plugin 0.1.13** · January 1, 2027 · [Get started](../README.md#get-started) · [Earlier beta](#version-0112)
 
 We tried **35 different questions** in English and Spanish, including eight with images. We used made-up situations based on questions that come up in sound teams. No console was connected.
 
-## Command-line checks
+### Command-line checks for 0.1.13
 
 | Model and app | Effort requested | Trials | What we observed |
 | --- | --- | ---: | --- |

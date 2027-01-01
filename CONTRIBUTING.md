@@ -8,7 +8,11 @@ What would you have liked someone to explain when you first used the 64S? Send u
 - **Correct an answer.** Tell us which app, version and language you used. A short example and the PreSonus manual title, section or page help us check it.
 - **Report a setup problem.** Name the step and what you saw instead.
 
+If you’d like, select where you use the guide. “Church” or “live venue” is enough. Leave out the venue name.
+
 ## En español
+
+Puedes indicar dónde usas la guía. Basta con decir «iglesia» o «evento en vivo». Omite el nombre del lugar.
 
 [Envíanos tu pregunta o comentario](https://github.com/solracnyc/studiolive-64s-plugin/issues/new?template=feedback.yml) con tu cuenta de GitHub. Si encontraste un error, indica la aplicación, la versión y la página del manual si la conoces.
 
