@@ -1,37 +1,37 @@
 # StudioLive 64 Plugin en español
 
-[Inicio en inglés](../README.md) · [Panel trasero](#panel-trasero) · [Preguntas para probar](#preguntas-para-probar) · [Beta comunitaria v0.1.14](https://github.com/solracnyc/studiolive-64s-plugin/releases/tag/v0.1.14)
+**PreSonus StudioLive 64S** · [English](../README.md) · [Beta comunitaria 0.2.0](https://github.com/solracnyc/studiolive-64s-plugin/releases/tag/v0.2.0)
 
-¿Estás preparando una **PreSonus StudioLive 64S** por primera vez? ¿Quieres que una voz se oiga más clara en los monitores? Esta guía comunitaria ayuda a ChatGPT, Codex, Claude y Claude Code a responder en **español o inglés** con una explicación breve y la fuente de PreSonus. Solo tienes que contar lo que ves o escuchas.
-
-[![Diagrama de la 64S. El modelo está a la derecha de la pantalla táctil. Los faders de canal están abajo. Abre la foto de PreSonus.](images/64s-controls-es.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445)
-
-**¿Es tu consola?** Busca **StudioLive 64S** a la derecha de la pantalla. Selecciona cualquiera de los dos dibujos de la consola para ver una foto real de PreSonus. [Panel de control](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445) · [Panel trasero](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445).
-
-**¿Tienes una foto?** Si tu chat acepta imágenes, elige el complemento, adjunta una foto o captura de pantalla y pregunta **«¿Qué significa esto?»**. Acércate para que se lea el nombre del control. Si la guía no cubre ese control, debería indicártelo.
+Aprende a preparar un micrófono, a distinguir mejor una voz o a ensayar sin la banda. Pregunta en español o en inglés. Recibirás una respuesta breve con un enlace a la fuente.
 
 ## Cómo empezar
 
-Elige tu aplicación. Las guías de instalación, los botones y las capturas de pantalla están en inglés.
-
-Probamos la versión 0.1.14 en la terminal con Codex y Claude Code. Aún no hemos probado esta versión en la web, en las aplicaciones de escritorio ni en el teléfono.
+**Primero instala el complemento en tu aplicación.** Elige la guía que corresponda. Incluye la descarga y los pasos para actualizar. Los botones y las capturas están en inglés.
 
 **Si usas ChatGPT**, [comprueba el acceso de tu cuenta](https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt) antes de descargar el archivo. Los planes Free y Go permiten buscar complementos, pero no ejecutar esta habilidad.
 
-- **ChatGPT** · En una computadora, [descarga el ZIP de ChatGPT](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.14/StudioLive-64-Plugin-ChatGPT.zip) y déjalo comprimido. En [Plugins](https://chatgpt.com/plugins) selecciona **Add → Upload plugin archive**, elige el ZIP y pulsa **Add plugin → Connect**. [Ver las capturas](ChatGPT.md#web-setup) · [Usar el teléfono después](ChatGPT.md#phone).
+- **ChatGPT** · En una computadora, [descarga el ZIP de ChatGPT](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64-Plugin-ChatGPT.zip) y déjalo comprimido. En [Plugins](https://chatgpt.com/plugins) selecciona **Add → Upload plugin archive**, elige el ZIP y pulsa **Add plugin → Connect**. [Ver las capturas](ChatGPT.md#web-setup) · [Usar el teléfono después](ChatGPT.md#phone).
 - **Codex** · [Aplicación de escritorio](Codex.md#desktop) · [Terminal](Codex.md#terminal).
-- **Claude** · En la [aplicación de escritorio](Claude-app.md#desktop-app), abre **Explore → Plugins → Add → Upload plugin**. Elige el [ZIP de Claude](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.14/StudioLive-64-Plugin-Claude-Code.zip) sin descomprimir y pulsa **Upload**. [Usar la versión web](Claude-app.md#claude-on-the-web).
+- **Claude** · En la [aplicación de escritorio](Claude-app.md#desktop-app), abre **Explore → Plugins → Add → Upload plugin**. Elige el [ZIP de Claude](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64-Plugin-Claude-Code.zip) sin descomprimir y pulsa **Upload**. [Usar la versión web](Claude-app.md#claude-on-the-web).
 - **Claude Code** · [Pestaña Code](Claude-app.md#desktop-app) · [Terminal](Other%20apps.md#claude-code).
 
-En un chat nuevo, selecciona el complemento antes de cada pregunta. En ChatGPT escribe `@` y busca **StudioLive 64 Plugin**. En Claude escribe `/` y elige **ask** de **Studiolive 64**. En Codex y Claude Code sigue las instrucciones de tu guía.
+Abre un chat nuevo y selecciona **StudioLive 64 Plugin** (en Claude, **Studiolive 64 → ask**). Prueba con **«¿Cómo preparo un micrófono para el ensayo?»** Selecciona el complemento cada vez que preguntes. Comprueba que aparezca **0.2.0** en la aplicación o sigue la verificación de tu guía. Abrir esta página por sí solo no instala el complemento.
 
-Primero pregunta **«Lee primero el archivo de la habilidad seleccionada. ¿Qué versión del complemento estoy usando?»**. Si ves **0.1.14**, prueba con **«¿Se puede usar FlexMix 13 como matriz en la 64S?»**.
+[Otras aplicaciones compatibles](Other%20apps.md#another-app-that-accepts-agent-skills) · [Ayuda](../CONTRIBUTING.md#en-español) · [Pruebas en la terminal](Testing.md). Aún no probamos esta versión en las aplicaciones web, de escritorio ni de teléfono.
 
-La respuesta es **no**. En la 64S, solo los FlexMix del 17 al 32 permiten el modo Matrix. [Consulta la sección 5.4 del manual de PreSonus](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_ES.pdf#page=38) en la página 38 del PDF, página impresa 34.
+## Antes del próximo ensayo
 
-**¿Por qué cambió la voz en la sala y se oye igual en mis audífonos?**
+**[Una voz, tres mezclas](Iglesia.md)** · Sigue la voz desde el micrófono hasta la sala, los audífonos y la transmisión. Incluye un diagrama, una primera prueba de nivel y un ensayo con pistas grabadas.
 
-[Ver el diagrama](Monitors.md#en-español) · [Descargar el video de 26 segundos](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.14/StudioLive-64S-Monitors-ES.mp4)
+[Voces más claras](Iglesia.md#voces-más-claras) · [Prueba de sonido virtual](Iglesia.md#prueba-de-sonido-virtual) · [Monitores](Monitors.md#en-español) · [Preguntas para probar](#preguntas-para-probar)
+
+## ¿Es tu consola?
+
+[![Diagrama de la 64S. El modelo está a la derecha de la pantalla táctil. Los faders de canal están abajo. Abre la foto de PreSonus.](images/64s-controls-es.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445)
+
+Busca **StudioLive 64S** a la derecha de la pantalla. Selecciona cualquiera de los dos dibujos de la consola para ver una foto real de PreSonus. [Panel de control](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445) · [Panel trasero](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445).
+
+**¿Tienes una foto?** Si tu chat acepta imágenes, elige el complemento, adjunta una foto o captura de pantalla y pregunta **«¿Qué significa esto?»**. Acércate para que se lea el nombre del control. Si la guía no cubre ese control, debería indicártelo.
 
 ## Panel trasero
 
@@ -119,6 +119,8 @@ Si la versión no coincide, falta una fuente o algo no queda claro, [abre un tic
 
 La IA puede equivocarse. Deja los ajustes en vivo en manos del responsable de sonido. En una emergencia, busca ayuda de inmediato.
 
+Iglesias, voluntarios, escuelas y profesionales de audio pueden usar la guía gratis y adaptarla para capacitación interna. Incluye la licencia con las copias del equipo. Para la reventa o redistribución pública, consulta la [licencia en inglés](../LICENSE). Puedes compartir el enlace al proyecto.
+
 Proyecto independiente de la comunidad. PreSonus y StudioLive son marcas de PreSonus Audio Electronics, Inc.
 
-[Modelos, pruebas y resultados en inglés](Testing.md) · [Seguridad y privacidad en inglés](../SECURITY.md) · [Condiciones de la beta](../LICENSE)
+[Modelos, pruebas y resultados en inglés](Testing.md) · [Seguridad y privacidad en inglés](../SECURITY.md) · [Licencia de uso comunitario](../LICENSE)

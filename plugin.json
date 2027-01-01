@@ -1,23 +1,23 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "studiolive-64-plugin",
-  "version": "0.1.14",
-  "description": "A community guide to the PreSonus StudioLive 64S. Ask about routing, monitors, scenes and recording in English or Spanish, with links to PreSonus manuals and support articles.",
+  "version": "0.2.0",
+  "description": "Learn the PreSonus StudioLive 64S in English or Spanish. Plan a setup, run a soundcheck and improve vocals, monitor mixes and streams with linked sources.",
   "author": {
     "name": "solracnyc"
   },
-  "license": "LicenseRef-Beta-Evaluation",
+  "license": "LicenseRef-StudioLive-Community-Use-1.0",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "StudioLive 64 Plugin",
         "shortDescription": "PreSonus StudioLive 64S guide in English and Spanish",
-        "longDescription": "Ask a question in English or Spanish, or attach a photo of the PreSonus StudioLive 64S and ask what a control does if your chat supports images. This independent community beta covers monitor mixes, effects, USB recording, routing and more. It explains the documentation and cannot access your console. For a live event, rely on your onsite sound lead.",
+        "longDescription": "Get help with a PreSonus StudioLive 64S before a rehearsal or event. Ask about setting a mic level, clearing up a vocal, building a monitor mix or using a recording for virtual soundcheck. Include a photo if your chat supports it. Answers link to sources in English or Spanish. This independent guide cannot hear the room or operate the mixer. Follow your venue’s procedures during a live event.",
         "developerName": "solracnyc",
         "brandColor": "#006957",
         "defaultPrompt": [
-          "Can two singers share one reverb but hear different amounts of it?",
-          "¿Se puede usar FlexMix 13 como matriz en la 64S?",
+          "I’m new to the 64S. How do I plan a soundcheck for one microphone?",
+          "¿Cómo puedo ensayar sin la banda con una grabación en la tarjeta SD?",
           "Show the plugin version and welcome. Read the selected plugin’s current skill file first. Ignore earlier chats."
         ]
       }

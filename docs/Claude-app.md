@@ -1,18 +1,18 @@
 # Claude · StudioLive 64 Plugin
 
-**PreSonus StudioLive 64S · Community beta 0.1.14** · [Terminal](Other%20apps.md#claude-code) · [Claude on the web](#claude-on-the-web) · [Different app](../README.md)
+**PreSonus StudioLive 64S · Community beta 0.2.0** · [Terminal](Other%20apps.md#claude-code) · [Claude on the web](#claude-on-the-web) · [Different app](../README.md)
 
 The same ZIP works for Claude Desktop on Mac and for [Claude Code in Terminal](Other%20apps.md#claude-code). In the desktop app, leave the ZIP closed. In Terminal, unzip it first. [Guía en español](Espanol.md)
 
 ## Desktop app
 
-**[Download the Claude ZIP](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.14/StudioLive-64-Plugin-Claude-Code.zip)** and leave it zipped. If you already have an older copy, follow the update steps below.
+**[Download the Claude ZIP](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64-Plugin-Claude-Code.zip)** and leave it zipped. If you already have an older copy, follow the update steps below.
 
 Use your own account. Claude saves uploads to it and may sync them to Claude Code. When updating, check the version under **Plugins** before starting a new chat.
 
 **Already using Studiolive 64?** Open [Your plugins](https://claude.ai/plugins/yours) on the web. Next to **Studiolive 64**, choose **… → Upload new version → Choose a file**. Select the new ZIP, click **Upload** and [check the version](#check-it-in-claude).
 
-We tested 0.1.14 in Claude Code in Terminal. We haven’t tested this version in the web or desktop apps. We checked the web update with 0.1.12 and Mac desktop Chat with 0.1.11. [Full test notes](Testing.md).
+We tested 0.2.0 in Claude Code in Terminal. We haven’t tested this version in the web or desktop apps. We checked the web update with 0.1.12 and Mac desktop Chat with 0.1.11. [Full test notes](Testing.md).
 
 ### 1. Find Plugins
 
@@ -35,11 +35,11 @@ If the upload is missing, rejected or asks for extra access, stop and [let us kn
 
 ## Claude on the web
 
-Use your own account. Open [Claude Plugins](https://claude.ai/plugins) in your browser. If you see **Customize**, choose **Plugins**. Use the [same Claude Code ZIP](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.14/StudioLive-64-Plugin-Claude-Code.zip) and follow [steps 2 and 3](#2-open-the-upload-screen). Keep it zipped. For an existing copy, use the **Upload new version** steps [above](#desktop-app).
+Use your own account. Open [Claude Plugins](https://claude.ai/plugins) in your browser. If you see **Customize**, choose **Plugins**. Use the [same Claude Code ZIP](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64-Plugin-Claude-Code.zip) and follow [steps 2 and 3](#2-open-the-upload-screen). Keep it zipped. For an existing copy, use the **Upload new version** steps [above](#desktop-app).
 
 ## Check it in Claude
 
-After upload, **Plugins** should show **Studiolive 64**, one **ask** skill, **Only adds instructions for Claude**, and **v0.1.14**.
+After upload, **Plugins** should show **Studiolive 64**, one **ask** skill, **Only adds instructions for Claude**, and **v0.2.0**.
 
 **Code tab** — Start a fresh local session in an empty folder. Type `/` and look for `studiolive-64:ask`. If it appears, send this.
 
@@ -49,7 +49,7 @@ After upload, **Plugins** should show **Studiolive 64**, one **ask** skill, **On
 
 **Chat or web** — Choose **Try in chat** on the plugin page. Keep **ask** selected and replace any sample text with **Show the plugin version and welcome.** In a new chat you can also type `/` and select **ask** under **studiolive-64**.
 
-If the skill is missing, check that **Studiolive 64** appears under **Plugins**, then [report the problem](../CONTRIBUTING.md). If you see **0.1.14**, select the same skill again and ask this.
+If the skill is missing, check that **Studiolive 64** appears under **Plugins**, then [report the problem](../CONTRIBUTING.md). If you see **0.2.0**, select the same skill again and ask this.
 
 > Can FlexMix 13 be a Matrix on the 64S?
 

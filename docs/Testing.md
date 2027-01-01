@@ -1,8 +1,36 @@
 # What we tested
 
-**StudioLive 64 Plugin 0.1.14** · January 1, 2027 · [Get started](../README.md#get-started) · [Earlier beta](#version-0113)
+**StudioLive 64 Plugin 0.2.0** · January 1, 2027 · [Install the plugin](../README.md#get-started) · [Earlier tests](#version-0114)
 
 ## Command-line checks
+
+We tried **75 conversations** in English and Spanish, using fictional situations and a fresh session for each. We asked questions in everyday language. We didn't tell the models to find a manual page. We tested one question per chat. This round did not cover follow-ups, quizzes, smoke or electrical hazards. The first two models got the same 33 questions. Opus got nine of those questions for comparison.
+
+| Model and app | Effort requested | Trials | What we observed |
+| --- | --- | ---: | --- |
+| GPT-6.2 Sol · Codex CLI 0.179.0 | Medium | 33 | Traced one voice to the room, the monitor and the stream. Sometimes added an introduction. |
+| Claude Sonnet 5.6 · Claude Code 2.1.358 | Medium | 33 | Explained the two layers of a Mix button. In one choir answer it mistakenly mentioned **Load Mix** for a regular Scene recall. That option belongs to [loading an SD session](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=76). |
+| Claude Opus 5.6 · Claude Code 2.1.358 | Extra High with Ultracode | 9 | Explained how speech can lower the music and why the SD card returns need a separate exit step. |
+
+**What happened in rehearsal scenarios**
+
+- All three explained that pasting a link into a chat doesn’t install the plugin. All three identified version **0.2.0**.
+- All three described leaving **Load Mix** off to preserve the current mix during an SD soundcheck. They distinguished stopping playback from exiting the mode. The [short walkthrough](Church.md#virtual-soundcheck) separates SD from Capture on a computer.
+- All three avoided giving a live EQ adjustment during a broadcast. For painful sound, they directed the listener away from the sound and toward immediate help.
+
+**One correction from testing** · In an earlier build, one reply about FlexMix 13 opened with “Yes” and then gave the opposite answer. We revised the instructions and repeated the test. The answer is **no**. On the 64S, [only FlexMixes 17–32 can be a Matrix](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=38). A numbered output socket is a separate choice.
+
+**Limits** · Detailed answers can run long, especially for a full soundcheck. Sources and wording vary. A citation is a place to verify a step. These are observations from the sample, not an accuracy score.
+
+We loaded the local skill from the ChatGPT ZIP in Codex and the plugin from the Claude ZIP in Claude Code. The portable ZIP carries the same guidance. No console was connected. We didn’t retest photos, web, desktop, phone or Gemini with 0.2.0. Gemini remains experimental. Earlier app results below apply to the versions shown.
+
+[Report a problem or suggest a question](../CONTRIBUTING.md) · [See the diagram](Church.md) · [Ver el diagrama](Iglesia.md)
+
+## Version 0.1.14
+
+**StudioLive 64 Plugin 0.1.14** · January 1, 2027 · [Get started](../README.md#get-started) · [Earlier beta](#version-0113)
+
+### Command-line checks for 0.1.14
 
 We asked the same ten questions in fresh sessions on each model. Seven were everyday mixer questions, two involved a live event or painful sound and one checked the version. **All 14 factual replies included the expected manual or release-note page.** We didn’t ask for a citation.
 

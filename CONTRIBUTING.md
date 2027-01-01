@@ -10,11 +10,15 @@ What would you have liked someone to explain when you first used the 64S? Send u
 
 If you’d like, select where you use the guide. “Church” or “live venue” is enough. Leave out the venue name.
 
+For setup support, tell us which app you installed the plugin in, the version it shows and the last step that worked. If installation failed, tell us where. We also welcome rehearsal questions.
+
 ## En español
 
 Puedes indicar dónde usas la guía. Basta con decir «iglesia» o «evento en vivo». Omite el nombre del lugar.
 
 [Envíanos tu pregunta o comentario](https://github.com/solracnyc/studiolive-64s-plugin/issues/new?template=feedback.yml) con tu cuenta de GitHub. Si encontraste un error, indica la aplicación, la versión y la página del manual si la conoces.
+
+Para pedir ayuda, indica en qué aplicación instalaste el complemento, la versión que aparece y el último paso que funcionó. Si falló la instalación, indica en qué paso. También puedes proponer preguntas para el ensayo.
 
 **Feedback is public.** A mixer photo or screenshot can help. Leave out personal details, recordings, private conversations and configuration files. [Report security or privacy concerns privately](SECURITY.md#report-a-concern).
 

@@ -39,7 +39,7 @@ body:
     id: version
     attributes:
       label: Version and language / Versión e idioma
-      placeholder: "0.1.14, English / 0.1.14, español"
+      placeholder: "0.2.0, English / 0.2.0, español"
   - type: textarea
     id: issue
     attributes:

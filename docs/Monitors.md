@@ -4,7 +4,7 @@
 
 Your in-ears may get the singer’s voice from a separate monitor mix called an **Aux**. Where that mix takes the voice from determines which changes you hear.
 
-**[Download the 26-second video](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.14/StudioLive-64S-Monitors-EN.mp4)** · Silent MP4 with captions · Under 1 MB
+**[Download the 26-second video](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64S-Monitors-EN.mp4)** · Silent MP4 with captions · Under 1 MB
 
 [![Three possible Aux send positions. Pre 1 skips channel EQ and the channel fader. Pre 2 includes EQ and skips the fader. Post follows both.](images/64s-aux.png)](images/64s-aux.png)
 
@@ -28,7 +28,7 @@ The drawing shows one direct voice and three possible settings. It leaves out ot
 
 Tus audífonos pueden recibir una mezcla de monitores aparte, llamada **Aux**. Lo que oyes depende del punto donde esa mezcla toma la voz.
 
-**[Descarga el video de 26 segundos](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.14/StudioLive-64S-Monitors-ES.mp4)** · MP4 sin audio, con texto en español · Menos de 1 MB
+**[Descarga el video de 26 segundos](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64S-Monitors-ES.mp4)** · MP4 sin audio, con texto en español · Menos de 1 MB
 
 [![Tres posiciones de envío Aux. Pre 1 toma la voz antes del EQ y del fader del canal. Pre 2 incluye el EQ. Post incluye los dos.](images/64s-aux-es.png)](images/64s-aux-es.png)
 

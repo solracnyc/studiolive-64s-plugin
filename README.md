@@ -1,28 +1,35 @@
 # StudioLive 64 Plugin
 
-[Get started](#get-started) · [Rear panel](#rear-panel) · [Questions to try](#questions-to-try) · [Guía en español](docs/Espanol.md) · [Beta 0.1.14 release notes](https://github.com/solracnyc/studiolive-64s-plugin/releases/tag/v0.1.14)
+**PreSonus StudioLive 64S** · [Español](docs/Espanol.md) · [Community beta 0.2.0](https://github.com/solracnyc/studiolive-64s-plugin/releases/tag/v0.2.0)
 
-Setting up a **PreSonus StudioLive 64S** for the first time? Trying to hear a vocal more clearly in your monitors? This community guide helps ChatGPT, Codex, Claude and Claude Code answer in **English or Spanish** with a short explanation followed by a link to the relevant PreSonus manual or support article. Just ask what you hear or see.
-
-[![64S layout. The model name is to the right of the touchscreen. The channel faders are below. Open the PreSonus photo.](docs/images/64s-controls.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445)
-
-**Is this your mixer?** Look for **StudioLive 64S** to the right of the screen. Select either mixer drawing to open a real photo from PreSonus. [Control surface](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445) · [Rear panel](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445).
-
-**Have a photo?** If your chat accepts images, select the plugin, attach a photo of the mixer or a screenshot and ask **“What does this mean?”** A close-up of the label helps. If the guide doesn’t cover that control, it should say so.
+Get help setting up a microphone, hearing a singer clearly or rehearsing without the band. Ask in English or Spanish and get a short answer with a link to the source.
 
 ## Get started
 
-Choose the app you use. Each guide includes the download and a first question to try.
+**Install the plugin in your app first.** Choose your app below. The guide for your app includes the correct download and update steps.
 
-- **ChatGPT** · [Web setup with screenshots](docs/ChatGPT.md#web-setup) · [Desktop](docs/ChatGPT.md#desktop-app) · [Phone](docs/ChatGPT.md#phone)
-- **Codex** · [Desktop](docs/Codex.md#desktop) · [Terminal](docs/Codex.md#terminal)
-- **Claude** · [Desktop](docs/Claude-app.md#desktop-app) · [Web](docs/Claude-app.md#claude-on-the-web)
-- **Claude Code** · [Desktop Code tab](docs/Claude-app.md#desktop-app) · [Terminal](docs/Other%20apps.md#claude-code)
-- [Other apps that support Agent Skills](docs/Other%20apps.md#another-app-that-accepts-agent-skills)
+- **[ChatGPT](docs/ChatGPT.md#web-setup)** · [Web setup with pictures](docs/ChatGPT.md#web-setup) · [Desktop](docs/ChatGPT.md#desktop-app) · [Phone](docs/ChatGPT.md#phone)
+- **[Claude](docs/Claude-app.md)** · [Desktop](docs/Claude-app.md#desktop-app) · [Web](docs/Claude-app.md#claude-on-the-web)
+- **[Codex](docs/Codex.md)** · [Desktop](docs/Codex.md#desktop) · [Terminal](docs/Codex.md#terminal)
+- **[Claude Code](docs/Other%20apps.md#claude-code)** · [Desktop Code tab](docs/Claude-app.md#desktop-app) · [Terminal](docs/Other%20apps.md#claude-code)
 
-**Why did the vocal change in the room but stay the same in my ears?**
+In a new chat, **select StudioLive 64 Plugin** (in Claude, choose **Studiolive 64 → ask**). Try asking **“How do I get one microphone ready for rehearsal?”** Select the plugin whenever you ask a new question. Check for **0.2.0** in your app or follow the version check in your setup guide. Opening this page alone doesn't install it.
 
-[See the monitor diagram](docs/Monitors.md) · [Download the 26-second video](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.14/StudioLive-64S-Monitors-EN.mp4) · [Ver en español](docs/Monitors.md#en-español)
+[Other compatible apps](docs/Other%20apps.md#another-app-that-accepts-agent-skills) · [Setup help](CONTRIBUTING.md) · [Test results](docs/Testing.md)
+
+## Before your next rehearsal
+
+**[One mic, three mixes](docs/Church.md)** · Follow the voice to the room, the singer and the livestream. Includes a diagram, a first soundcheck and a way to rehearse with recorded tracks.
+
+[Clearer vocals](docs/Church.md#clearer-vocals) · [Virtual soundcheck](docs/Church.md#virtual-soundcheck) · [Monitor lesson](docs/Monitors.md) · [Questions to try](#questions-to-try)
+
+## Is this your mixer?
+
+[![64S layout. The model name is to the right of the touchscreen. The channel faders are below. Open the PreSonus photo.](docs/images/64s-controls.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445)
+
+Look for **StudioLive 64S** to the right of the screen. Select either mixer drawing to open a real photo from PreSonus. [Control surface](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445) · [Rear panel](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445).
+
+**Have a photo?** If your chat accepts images, select the plugin, attach a photo of the mixer or a screenshot and ask **“What does this mean?”** A close-up of the label helps. If the guide doesn’t cover that control, it should say so.
 
 ## Rear panel
 
@@ -108,10 +115,12 @@ What did you hear, what did you expect, and which app did you use? A short examp
 
 **[Open a GitHub issue](https://github.com/solracnyc/studiolive-64s-plugin/issues/new?template=feedback.yml)** to suggest a question, report a problem or flag a page that doesn’t match the answer. English and Spanish are welcome. [What to include](CONTRIBUTING.md) · Issues are public.
 
-**Models tested** · GPT-6.2 Sol and Claude Sonnet 5.6. [Results, effort levels and past Opus tests](docs/Testing.md) · [Gemini Neon is still in testing](docs/Testing.md#gemini-neon).
+**Models tested** · GPT-6.2 Sol, Claude Sonnet 5.6 and Claude Opus 5.6. [Results, effort levels and test limits](docs/Testing.md) · [Gemini Neon is still in testing](docs/Testing.md#gemini-neon).
 
 AI can make mistakes. For live changes, work with your sound team.
 
-[Safety and privacy](SECURITY.md) · [Beta terms](LICENSE)
+[Safety and privacy](SECURITY.md) · [Community Use License](LICENSE)
+
+Churches, volunteers, schools and paid engineers may use this guide free and adapt it for internal training. Keep the license with team copies. For resale or public redistribution, see the [license](LICENSE). You can share the project link.
 
 Independent community project. PreSonus and StudioLive are trademarks of PreSonus Audio Electronics, Inc. Product names identify compatible equipment and apps. No affiliation or endorsement is implied.
