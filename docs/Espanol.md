@@ -2,7 +2,7 @@
 
 **PreSonus StudioLive 64S** · [English](../README.md) · [Beta comunitaria 0.2.0](https://github.com/solracnyc/studiolive-64s-plugin/releases/tag/v0.2.0)
 
-Pregunta en español o inglés sobre voces, monitores y sonido para la transmisión. Las respuestas incluyen las fuentes.
+**¿Se mueven los medidores pero no se oye nada?** Pregunta cómo ajustar micrófonos y monitores, mejorar las voces y el audio de la transmisión, grabar ensayos o guardar tu mezcla. Respuestas en español o inglés, con fuentes.
 
 ## Cómo empezar
 
@@ -41,7 +41,7 @@ En ChatGPT, los planes Free y Go permiten buscar complementos, pero no ejecutar 
 
 [![Diagrama de la 64S. El modelo está a la derecha de la pantalla táctil. Los faders de canal están abajo. Abre la foto de PreSonus.](images/64s-controls-es.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445)
 
-Busca **StudioLive 64S** a la derecha de la pantalla. Toca cualquiera de los dibujos para ver la foto de PreSonus.
+Busca **StudioLive 64S** a la derecha de la pantalla. Toca el dibujo del panel frontal o trasero para ver la foto de PreSonus.
 
 **¿Dudas sobre un control?** Si tu chat acepta fotos, selecciona el complemento, adjunta una foto de cerca y pregunta «¿Para qué sirve?».
 
@@ -53,11 +53,15 @@ En la [64S](https://www.presonus.com/products/studiolive-64s-digital-console-mix
 
 ## Antes del próximo ensayo
 
-Selecciona el complemento y pregunta **«¿Cómo preparo un micrófono para el ensayo?»**
+Selecciona el complemento y pregunta **«¿Cómo preparo un micrófono para el ensayo?»** Toca el diagrama para ver la [prueba de sonido paso a paso](Iglesia.md#primera-prueba-de-sonido).
 
-[Una voz, tres mezclas](Iglesia.md) muestra cómo llega la voz a la sala, a los audífonos y a la transmisión.
+[![Una voz, tres mezclas. En este ejemplo, la voz llega a la sala por Main L/R, al monitor del cantante por una mezcla Aux y a la transmisión por USB. Abre la guía de la prueba de sonido.](images/64s-church-es.png)](Iglesia.md#primera-prueba-de-sonido)
 
-[Voces más claras](Iglesia.md#voces-más-claras) · [Prueba de sonido virtual](Iglesia.md#prueba-de-sonido-virtual) · [Monitores](Monitors.md#en-español)
+**Subí el volumen de la voz en la sala. ¿Por qué sigue tan baja en mis audífonos?**
+
+[Descarga el video de 26 segundos](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64S-Monitors-ES.mp4) · MP4 sin audio, con texto en español · Menos de 1 MB
+
+[Guía de monitores](Monitors.md#en-español) · [Voces más claras](Iglesia.md#voces-más-claras) · [Prueba de sonido virtual](Iglesia.md#prueba-de-sonido-virtual)
 
 ## Preguntas para probar
 
@@ -140,4 +144,4 @@ Iglesias, voluntarios, escuelas y profesionales de audio pueden usar la guía gr
 
 Proyecto independiente de la comunidad. PreSonus y StudioLive son marcas de PreSonus Audio Electronics, Inc.
 
-En inglés · [Modelos y resultados](Testing.md) · [Seguridad y privacidad](../SECURITY.md) · [Licencia de uso comunitario](../LICENSE)
+En inglés · [Modelos y resultados](Testing.md) · [Seguridad, privacidad y revisiones con IA](../SECURITY.md#security-reviews) · [Licencia de uso comunitario](../LICENSE)

@@ -2,7 +2,7 @@
 
 **PreSonus StudioLive 64S** · [Español](docs/Espanol.md) · [Community beta 0.2.0](https://github.com/solracnyc/studiolive-64s-plugin/releases/tag/v0.2.0)
 
-Get help with vocals, monitors and livestream sound in English or Spanish. Answers include sources.
+**Meters moving but no sound?** Get help with mic setup, clearer vocals, monitor mixes and livestream audio. Learn to record rehearsals and save your mix. Answers in English or Spanish, with sources.
 
 ## Get started
 
@@ -38,7 +38,7 @@ Choose your app for the download and setup steps.
 
 [![64S layout. The model name is to the right of the touchscreen. The channel faders are below. Open the PreSonus photo.](docs/images/64s-controls.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445)
 
-Look for **StudioLive 64S** to the right of the screen. Tap either drawing for the PreSonus photo.
+Look for **StudioLive 64S** to the right of the screen. Tap the front or rear panel drawing for the PreSonus photo.
 
 **Stuck on a control?** If your chat accepts photos, select the plugin, attach a close-up and ask “What does this do?”
 
@@ -50,11 +50,15 @@ On the [64S](https://www.presonus.com/products/studiolive-64s-digital-console-mi
 
 ## Before your next rehearsal
 
-Select the plugin and ask **“How do I set up a mic for rehearsal?”**
+Select the plugin and ask **“How do I set up a mic for rehearsal?”** Tap the diagram for a [step-by-step soundcheck](docs/Church.md#first-soundcheck).
 
-[One mic, three mixes](docs/Church.md) shows how a voice reaches the room, a singer’s ears and the stream.
+[![One mic, three mixes. In this example the voice goes to the room through Main L/R, to the singer’s monitor through an Aux and to the livestream through USB. Open the soundcheck guide.](docs/images/64s-church.png)](docs/Church.md#first-soundcheck)
 
-[Clearer vocals](docs/Church.md#clearer-vocals) · [Virtual soundcheck](docs/Church.md#virtual-soundcheck) · [Monitors](docs/Monitors.md)
+**I turned up the vocal in the room. Why is it still quiet in my in-ears?**
+
+[Download the 26-second video](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64S-Monitors-EN.mp4) · Silent MP4 with captions · Under 1 MB
+
+[Read the monitor guide](docs/Monitors.md) · [Clearer vocals](docs/Church.md#clearer-vocals) · [Virtual soundcheck](docs/Church.md#virtual-soundcheck)
 
 ## Questions to try
 
@@ -133,7 +137,7 @@ The plugin, firmware and Universal Control update separately. [Check software an
 
 **Models tested** · GPT-6.2 Sol, Claude Sonnet 5.6 and Claude Opus 5.6. [Results and limits](docs/Testing.md) · [Gemini is still in testing](docs/Testing.md#gemini-neon).
 
-AI can make mistakes. Leave live changes to your sound team. [Safety and privacy](SECURITY.md)
+AI can make mistakes. Leave live changes to your sound team. [Security, privacy and AI reviews](SECURITY.md#security-reviews)
 
 Churches, volunteers, schools and paid engineers may use this guide free and adapt it for internal training. Keep the license with team copies. For resale or public redistribution, see the [Community Use License](LICENSE). You can share the project link.
 
