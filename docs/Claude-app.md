@@ -1,12 +1,12 @@
 # Claude · StudioLive 64 Plugin
 
-**PreSonus StudioLive 64S · Community beta 0.1.12** · [Terminal](Other%20apps.md#claude-code) · [Claude on the web](#claude-on-the-web) · [Different app](../README.md)
+**PreSonus StudioLive 64S · Community beta 0.1.13** · [Terminal](Other%20apps.md#claude-code) · [Claude on the web](#claude-on-the-web) · [Different app](../README.md)
 
 The same ZIP works for Claude Desktop on Mac and for [Claude Code in Terminal](Other%20apps.md#claude-code). In the desktop app, leave the ZIP closed. In Terminal, unzip it first. [Guía en español](Espanol.md)
 
 ## Desktop app
 
-**[Download the Claude ZIP](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.12/StudioLive-64-Plugin-Claude-Code.zip)** and leave it zipped. Already added it? [Check it in Claude](#check-it-in-claude).
+**[Download the Claude ZIP](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.13/StudioLive-64-Plugin-Claude-Code.zip)** and leave it zipped. If you already have an older copy, follow the update steps below.
 
 Use your own account. Claude saves uploads to it and may sync them to Claude Code. When updating, check the version under **Plugins** before starting a new chat.
 
@@ -35,11 +35,11 @@ If the upload is missing, rejected or asks for extra access, stop and [let us kn
 
 ## Claude on the web
 
-Use your own account. Open [Claude Plugins](https://claude.ai/plugins) in your browser. If you see **Customize**, choose **Plugins**. Use the [same Claude Code ZIP](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.12/StudioLive-64-Plugin-Claude-Code.zip) and follow [steps 2 and 3](#2-open-the-upload-screen). Keep it zipped. For an existing copy, use the **Upload new version** steps [above](#desktop-app).
+Use your own account. Open [Claude Plugins](https://claude.ai/plugins) in your browser. If you see **Customize**, choose **Plugins**. Use the [same Claude Code ZIP](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.13/StudioLive-64-Plugin-Claude-Code.zip) and follow [steps 2 and 3](#2-open-the-upload-screen). Keep it zipped. For an existing copy, use the **Upload new version** steps [above](#desktop-app).
 
 ## Check it in Claude
 
-After upload, **Plugins** should show **Studiolive 64**, one **ask** skill, **Only adds instructions for Claude**, and **v0.1.12**.
+After upload, **Plugins** should show **Studiolive 64**, one **ask** skill, **Only adds instructions for Claude**, and **v0.1.13**.
 
 **Code tab** — Start a fresh local session in an empty folder. Type `/` and look for `studiolive-64:ask`. If it appears, send this.
 
@@ -49,14 +49,14 @@ After upload, **Plugins** should show **Studiolive 64**, one **ask** skill, **On
 
 **Chat or web** — Choose **Try in chat** on the plugin page. Keep **ask** selected and replace any sample text with **Show the plugin version and welcome.** In a new chat you can also type `/` and select **ask** under **studiolive-64**.
 
-If the skill is missing, check that **Studiolive 64** appears under **Plugins**, then [report the problem](../CONTRIBUTING.md). If you see **0.1.12**, select the same skill again and ask this.
+If the skill is missing, check that **Studiolive 64** appears under **Plugins**, then [report the problem](../CONTRIBUTING.md). If you see **0.1.13**, select the same skill again and ask this.
 
 > Can FlexMix 13 be a Matrix on the 64S?
 
 **No.** On the 64S, only FlexMixes **17–32** support Matrix mode. [PreSonus StudioLive Series III SE Consoles — Owner’s Manual, section 5.4, PDF page 38 (printed 34)](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=38).
 
-If the version is missing or wrong, or the answer disagrees, stop and [let us know](../CONTRIBUTING.md). You can disable or remove the plugin under **Plugins** when finished.
+If you see an older version, use [Upload new version](#desktop-app), then check again in a fresh chat. If the version is still missing or wrong, or the answer disagrees, [let us know](../CONTRIBUTING.md). You can disable or remove the plugin under **Plugins** when finished.
 
-Keep personal details private and leave live changes to your sound team. You can ask for a quiz or the GitHub feedback link at any time.
+If attachments are available, try a photo of your mixer screen with “What do these controls mean?” Leave live changes to your sound team. You can ask for a quiz or the GitHub feedback link at any time.
 
 [Claude’s desktop menus](https://code.claude.com/docs/en/plugins/install) · [How Claude plugins work](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) · [Choose an app](../README.md)

@@ -12,8 +12,8 @@ What would you have liked someone to explain when you first used the 64S? Send u
 
 [Envíanos tu pregunta o comentario](https://github.com/solracnyc/studiolive-64s-plugin/issues/new?template=feedback.yml) con tu cuenta de GitHub. Si encontraste un error, indica la aplicación, la versión y la página del manual si la conoces.
 
-**Feedback is public.** Please use a made-up example. Keep personal details, equipment settings, recordings, private conversations and files out of the form. [Report security or privacy concerns privately](SECURITY.md#report-a-concern).
+**Feedback is public.** A mixer photo or screenshot can help. Leave out personal details, recordings, private conversations and configuration files. [Report security or privacy concerns privately](SECURITY.md#report-a-concern).
 
-**Los comentarios son públicos.** Usa un ejemplo ficticio. No compartas datos personales, ajustes, grabaciones, conversaciones privadas ni archivos. [Informa sobre seguridad o privacidad en privado](SECURITY.md#report-a-concern).
+**Los comentarios son públicos.** Una foto de la consola o una captura de pantalla puede ayudar. Omite datos personales, grabaciones, conversaciones privadas y archivos de configuración. [Informa sobre seguridad o privacidad en privado](SECURITY.md#report-a-concern).
 
 [Back to the guide](README.md) · [Guía en español](docs/Espanol.md)

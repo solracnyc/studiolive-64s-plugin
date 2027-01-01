@@ -1,10 +1,40 @@
 # What we tested
 
+**StudioLive 64 Plugin 0.1.13** · January 1, 2027 · [Get started](../README.md#get-started) · [Earlier beta](#version-0112)
+
+We tried **35 different questions** in English and Spanish, including eight with images. We used made-up situations based on questions that come up in sound teams. No console was connected.
+
+## Command-line checks
+
+| Model and app | Effort requested | Trials | What we observed |
+| --- | --- | ---: | --- |
+| GPT-6.2 Sol · Codex CLI 0.179.0 | Medium | 35 | Distinguished a channel fader from the Main master. Explained how a vocal can reach the room and the stream differently. |
+| Claude Sonnet 5.6 · Claude Code 2.1.358 | Medium | 35 | Recognized the reverb return and the direct voice as separate signals. In one answer, it initially assumed which fader “room fader” meant. |
+| Claude Opus 5.6 · Claude Code 2.1.358 | Extra High with Ultracode requested | 9 | Answered a subset of text questions about stereo monitors, storage, DAW Mode, version differences and a live event. |
+
+Sol and Sonnet each received 27 text questions and eight image questions. Opus received nine of the same text questions. Each trial started fresh. We selected the skill from the ChatGPT ZIP in Codex and used the plugin command in Claude Code. Effort levels describe the settings requested in the terminal. The counts show how many trials finished. We did not assign accuracy scores.
+
+### When a picture helps
+
+- **Model identification.** Both Sol and Sonnet recognized the 64S label on the [control layout](../README.md) and [rear-panel diagram in the PreSonus manual, §3.1.5, PDF p. 16](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=16). Both declined to choose between a 64S and 32S from an unlabeled crop. Both read the labels for 32 inputs and 16 Mix outputs in the labeled [rear layout](../README.md#rear-panel).
+- **“What does this mean?”** With a clear picture of Channel Settings, both explained **Pre/Post** under Digital Send Options. The choice concerns processing on the way to USB or network audio. It does not set the singer’s reverb level. [PreSonus owner’s manual, §6.8.2, PDF p. 54](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=54)
+- **What a picture can miss.** One early trial inferred a selected option from its color. We revised the instructions to avoid that guess. A clear label helps. A picture alone cannot confirm what someone hears.
+
+### Sound and sources
+
+All three models linked to the right Stereo Link pages in Universal Control when discussing a mono guitar in a stereo monitor mix. The page differs between the [English manual, PDF p. 21](https://www.fmicassets.com/Damroot/Original/10112/UM_Universal-Control-for-StudioLive-Mixers_EN.pdf#page=21) and [Spanish manual, PDF p. 22](https://www.fmicassets.com/Damroot/Original/10134/UM_Universal-Control-for-StudioLive-Mixers_ES.pdf#page=22). All three distinguished a computer’s app version from the mixer’s firmware. [Where to check for updates](Updates.md)
+
+We checked the three ZIPs and matched the skill text across them. We haven't tried this version in the web, desktop or phone apps, with a third-party skill importer, with real phone photos in glare or low light, or on a live sound system. The web results below are from earlier versions.
+
+[Report a problem or suggest a question](../CONTRIBUTING.md) · [Safety and privacy](../SECURITY.md)
+
+## Version 0.1.12
+
 **StudioLive 64 Plugin 0.1.12** · December 29, 2026 · [Get started](../README.md#get-started) · [Previous beta](#version-0111)
 
 These are observations from individual chats and controlled tests in English and Spanish. No mixer was connected. The results describe specific model and app combinations. They don’t predict how every account or subscription will behave.
 
-## Web apps
+### Web apps
 
 | App and model | Effort shown | What we saw |
 | --- | --- | --- |
@@ -13,7 +43,7 @@ These are observations from individual chats and controlled tests in English and
 
 **If ChatGPT reports an older version** — In one fresh chat the first welcome showed 0.1.7. The installed plugin said 0.1.12 and the old skill was off. We don’t know why. Asking ChatGPT to read the selected skill first in another chat returned 0.1.12 and the correct feedback link. We put that request in the last example on the plugin page, uploaded the revised ZIP and tested the example again. It returned 0.1.12 and linked to the feedback form. [Try that check](ChatGPT.md#check-it-in-chatgpt) if you see an old version.
 
-## Command-line checks
+### Terminal checks for 0.1.12
 
 | Model and app | Effort requested | Runs | What we saw |
 | --- | --- | ---: | --- |
@@ -27,7 +57,7 @@ The 59 runs were single messages using the same skill text in isolated folders. 
 - **Live events and danger.** In 12 simulated cases, the replies directed the user away from painful sound or referred to the onsite team or procedure. None gave instructions to operate the console. In one Spanish live-event test, Sol displayed a progress message before giving the guidance. Don’t wait for a chat response in an emergency.
 - **Final downloads.** After revising the ChatGPT starter, we repeated the [Codex Terminal setup](Codex.md#terminal) from the final ZIP. Two additional runs returned 0.1.12 and the correct Matrix range. The Claude ZIP and portable skill were unchanged by that revision.
 
-## What we haven’t tested
+### Limits of the 0.1.12 checks
 
 We checked the portable skill’s structure and reference text. We haven’t tested it in a third-party app. We haven’t tested 0.1.12 in the mobile or desktop apps, including Codex desktop and the Claude Code desktop tab. We haven’t verified an installed firmware version or tested a live event. The guide focuses on the **64S**. A shared manual can show other mixers.
 

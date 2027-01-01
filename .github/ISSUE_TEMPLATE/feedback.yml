@@ -5,9 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        This issue is public. Leave out personal details, files, photos, logs and security concerns. For private reporting, see [Security](https://github.com/solracnyc/studiolive-64s-plugin/blob/main/SECURITY.md).
+        This issue is public. A picture of the mixer can help. Leave out personal details, logs, configuration files and security concerns. For private reporting, see [Security](https://github.com/solracnyc/studiolive-64s-plugin/blob/main/SECURITY.md).
 
-        Este comentario será público. No publiques datos privados, archivos, fotos ni problemas de seguridad.
+        Este comentario será público. Una foto de la consola puede ayudar. Omite datos privados, registros, archivos de configuración y problemas de seguridad. [Cómo informar en privado](https://github.com/solracnyc/studiolive-64s-plugin/blob/main/SECURITY.md#report-a-concern).
   - type: dropdown
     id: product
     attributes:
@@ -25,7 +25,7 @@ body:
     id: version
     attributes:
       label: Version and language / Versión e idioma
-      placeholder: "0.1.12, English / 0.1.12, español"
+      placeholder: "0.1.13, English / 0.1.13, español"
   - type: textarea
     id: issue
     attributes:

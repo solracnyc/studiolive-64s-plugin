@@ -1,12 +1,12 @@
 # ChatGPT · StudioLive 64 Plugin
 
-**PreSonus StudioLive 64S · Community beta 0.1.12** · [Web setup](#web-setup) · [Phone](#phone) · [Different app](../README.md)
+**PreSonus StudioLive 64S · Community beta 0.1.13** · [Web setup](#web-setup) · [Phone](#phone) · [Different app](../README.md)
 
 Start on a computer with the [illustrated web setup](#web-setup). You’ll add one skill for the PreSonus StudioLive 64S, then ask it to find a specific part of the owner’s manual. [Guía en español](Espanol.md) · [Using Codex?](Codex.md)
 
 ## Desktop app
 
-We verified the web setup. Desktop and phone menus may vary and we haven’t tested them.
+We verified the web setup with an earlier beta. We haven’t tested 0.1.13 in ChatGPT on the web, desktop or phone.
 
 Open ChatGPT. Look for **StudioLive 64 Plugin** under **Plugins → Installed**.
 
@@ -19,9 +19,11 @@ Got this link by text? [Set up on a computer first](#web-setup). Then open the C
 
 ## Web setup
 
+Screenshots show an earlier beta. Use the ZIP linked on this page and verify the version in a new chat.
+
 **Before you download** — The plugin needs a ChatGPT account with access to plugin extensions. Free and Go accounts can browse plugins but can’t run this skill. [Check your account’s access](https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt).
 
-**[Download the ChatGPT ZIP](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.12/StudioLive-64-Plugin-ChatGPT.zip)** and leave it zipped. Add it under **Plugins**, never as a chat attachment.
+**[Download the ChatGPT ZIP](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.1.13/StudioLive-64-Plugin-ChatGPT.zip)** and leave it zipped. Add it under **Plugins**, never as a chat attachment.
 
 **Already have StudioLive 64 Plugin?** Open it in [Plugins](https://chatgpt.com/plugins). Choose **… → Edit**, then **… → Upload new version → Choose file**. Select the new ZIP. When you see **New version uploaded**, open the plugin and [check it in ChatGPT](#check-it-in-chatgpt).
 
@@ -61,14 +63,14 @@ In a new chat, type `@` and select **StudioLive 64 Plugin**. If you used the exa
 
 > Show the plugin version and welcome. Read the selected plugin’s current skill file first. Ignore earlier chats.
 
-Look for **0.1.12**. Then select the plugin again for this question.
+Look for **0.1.13**. Then select the plugin again for this question.
 
 > Can FlexMix 13 be a Matrix on the 64S?
 
 **No.** On the 64S, only FlexMixes **17–32** support Matrix mode. [PreSonus StudioLive Series III SE Consoles — Owner’s Manual, section 5.4, PDF page 38 (printed 34)](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_EN.pdf#page=38).
 
-**Seeing a different version?** The plugin page shows the installed version under **Information → Version**. If it says 0.1.12 but the chat gives an older answer, open a new chat and use the full message above. If it still disagrees, [let us know](../CONTRIBUTING.md). You can turn the skill off under **Settings** on the plugin page.
+**Seeing a different version?** The plugin page shows the installed version under **Information → Version**. If it says 0.1.13 but the chat gives an older answer, open a new chat and use the full message above. If it still disagrees, [let us know](../CONTRIBUTING.md). You can turn the skill off under **Settings** on the plugin page.
 
-Select the plugin when you have another question. You can also ask for a quiz or the GitHub feedback link. Keep personal information private and leave live changes to your sound team.
+Select the plugin when you have another question. You can also ask for a quiz or the GitHub feedback link. If attachments are available, try a photo of your mixer screen with “What do these controls mean?” Leave live changes to your sound team.
 
 [OpenAI’s plugin instructions](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) · [What we tested](Testing.md) · [Choose an app](../README.md)
