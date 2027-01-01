@@ -6,13 +6,14 @@ Get help with vocals, monitors and livestream sound in English or Spanish. Answe
 
 ## Get started
 
-**Copy this into ChatGPT, Claude or your AI assistant.** Have a computer handy for setup.
+**Tap the copy icon, then paste the message into your AI chat.**
 
 ```text
 Help me install this
-AI plugin step by step.
-Read the guide and ask which
+AI plugin. Ask which
 app and device I use.
+Follow the guide
+one step at a time.
 
 https://github.com/solracnyc/studiolive-64s-plugin
 ```
@@ -33,14 +34,6 @@ Choose your app for the download and setup steps.
 
 </details>
 
-After setup, select the plugin and ask **“How do I set up a mic for rehearsal?”**
-
-## Before your next rehearsal
-
-[One mic, three mixes](docs/Church.md) shows how a voice reaches the room, a singer’s ears and the stream.
-
-[Clearer vocals](docs/Church.md#clearer-vocals) · [Virtual soundcheck](docs/Church.md#virtual-soundcheck) · [Monitors](docs/Monitors.md)
-
 ## Is this your mixer?
 
 [![64S layout. The model name is to the right of the touchscreen. The channel faders are below. Open the PreSonus photo.](docs/images/64s-controls.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445)
@@ -54,6 +47,14 @@ Look for **StudioLive 64S** to the right of the screen. Tap either drawing for t
 [![64S rear layout. Two rows of inputs above one row of Mix outputs. Open the PreSonus photo.](docs/images/64s-rear.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445)
 
 On the [64S](https://www.presonus.com/products/studiolive-64s-digital-console-mixer), input **1** is at the top right. Two rows hold **32 mic/line inputs**. Below them are **16 Mix outputs**.
+
+## Before your next rehearsal
+
+Select the plugin and ask **“How do I set up a mic for rehearsal?”**
+
+[One mic, three mixes](docs/Church.md) shows how a voice reaches the room, a singer’s ears and the stream.
+
+[Clearer vocals](docs/Church.md#clearer-vocals) · [Virtual soundcheck](docs/Church.md#virtual-soundcheck) · [Monitors](docs/Monitors.md)
 
 ## Questions to try
 

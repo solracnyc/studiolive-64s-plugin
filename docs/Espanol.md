@@ -6,13 +6,15 @@ Pregunta en español o inglés sobre voces, monitores y sonido para la transmisi
 
 ## Cómo empezar
 
-**Copia este mensaje en ChatGPT, Claude o tu asistente de IA.** Ten a mano una computadora para la instalación.
+**Toca el icono de copiar y pega el mensaje en el chat de tu asistente de IA.**
 
 ```text
 Ayúdame a instalar
-este plugin de IA paso a paso.
-Lee la guía y pregúntame qué
-aplicación y dispositivo uso.
+este plugin de IA.
+Pregúntame qué app y
+qué dispositivo uso.
+Usa la guía y dame
+un paso a la vez.
 
 https://github.com/solracnyc/studiolive-64s-plugin
 ```
@@ -35,14 +37,6 @@ En ChatGPT, los planes Free y Go permiten buscar complementos, pero no ejecutar 
 
 </details>
 
-Después de instalarlo, selecciona el complemento y pregunta **«¿Cómo preparo un micrófono para el ensayo?»**
-
-## Antes del próximo ensayo
-
-[Una voz, tres mezclas](Iglesia.md) muestra cómo llega la voz a la sala, a los audífonos y a la transmisión.
-
-[Voces más claras](Iglesia.md#voces-más-claras) · [Prueba de sonido virtual](Iglesia.md#prueba-de-sonido-virtual) · [Monitores](Monitors.md#en-español)
-
 ## ¿Es tu consola?
 
 [![Diagrama de la 64S. El modelo está a la derecha de la pantalla táctil. Los faders de canal están abajo. Abre la foto de PreSonus.](images/64s-controls-es.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445)
@@ -56,6 +50,14 @@ Busca **StudioLive 64S** a la derecha de la pantalla. Toca cualquiera de los dib
 [![Diagrama del panel trasero de la 64S. Dos filas de entradas arriba y salidas Mix debajo. Abre la foto de PreSonus.](images/64s-rear-es.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445)
 
 En la [64S](https://www.presonus.com/products/studiolive-64s-digital-console-mixer), la entrada **1** está arriba a la derecha. Las dos primeras filas tienen **32 entradas de micrófono o línea**. Debajo hay **16 salidas Mix**.
+
+## Antes del próximo ensayo
+
+Selecciona el complemento y pregunta **«¿Cómo preparo un micrófono para el ensayo?»**
+
+[Una voz, tres mezclas](Iglesia.md) muestra cómo llega la voz a la sala, a los audífonos y a la transmisión.
+
+[Voces más claras](Iglesia.md#voces-más-claras) · [Prueba de sonido virtual](Iglesia.md#prueba-de-sonido-virtual) · [Monitores](Monitors.md#en-español)
 
 ## Preguntas para probar
 
