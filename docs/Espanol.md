@@ -2,56 +2,73 @@
 
 **PreSonus StudioLive 64S** · [English](../README.md) · [Beta comunitaria 0.2.0](https://github.com/solracnyc/studiolive-64s-plugin/releases/tag/v0.2.0)
 
-Aprende a preparar un micrófono, a distinguir mejor una voz o a ensayar sin la banda. Pregunta en español o en inglés. Recibirás una respuesta breve con un enlace a la fuente.
+Pregunta en español o inglés sobre voces, monitores y sonido para la transmisión. Las respuestas incluyen las fuentes.
 
 ## Cómo empezar
 
-**Primero instala el complemento en tu aplicación.** Elige la guía que corresponda. Incluye la descarga y los pasos para actualizar. Los botones y las capturas están en inglés.
+**Copia este mensaje en ChatGPT, Claude o tu asistente de IA.** Ten a mano una computadora para la instalación.
 
-**Si usas ChatGPT**, [comprueba el acceso de tu cuenta](https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt) antes de descargar el archivo. Los planes Free y Go permiten buscar complementos, pero no ejecutar esta habilidad.
+```text
+Ayúdame a instalar
+este plugin de IA paso a paso.
+Lee la guía y pregúntame qué
+aplicación y dispositivo uso.
 
-- **ChatGPT** · En una computadora, [descarga el ZIP de ChatGPT](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64-Plugin-ChatGPT.zip) y déjalo comprimido. En [Plugins](https://chatgpt.com/plugins) selecciona **Add → Upload plugin archive**, elige el ZIP y pulsa **Add plugin → Connect**. [Ver las capturas](ChatGPT.md#web-setup) · [Usar el teléfono después](ChatGPT.md#phone).
-- **Codex** · [Aplicación de escritorio](Codex.md#desktop) · [Terminal](Codex.md#terminal).
+https://github.com/solracnyc/studiolive-64s-plugin
+```
+
+<details>
+<summary><strong>Instalar por tu cuenta o actualizar</strong></summary>
+
+Las guías con capturas están en inglés. Para actualizar una copia que subiste a ChatGPT o Claude, busca **Upload new version** en la guía de tu aplicación.
+
+En ChatGPT, los planes Free y Go permiten buscar complementos, pero no ejecutar esta habilidad.
+
+- **ChatGPT** · [Comprueba el acceso de tu cuenta](https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt). En una computadora, [descarga el ZIP de ChatGPT](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64-Plugin-ChatGPT.zip) y déjalo comprimido. En [Plugins](https://chatgpt.com/plugins), elige **Add → Upload plugin archive**, selecciona el ZIP y pulsa **Add plugin → Connect**. [Ver las capturas](ChatGPT.md#web-setup) · [Usar el teléfono después](ChatGPT.md#phone).
 - **Claude** · En la [aplicación de escritorio](Claude-app.md#desktop-app), abre **Explore → Plugins → Add → Upload plugin**. Elige el [ZIP de Claude](https://github.com/solracnyc/studiolive-64s-plugin/releases/download/v0.2.0/StudioLive-64-Plugin-Claude-Code.zip) sin descomprimir y pulsa **Upload**. [Usar la versión web](Claude-app.md#claude-on-the-web).
-- **Claude Code** · [Pestaña Code](Claude-app.md#desktop-app) · [Terminal](Other%20apps.md#claude-code).
+- **Codex** · [Escritorio](Codex.md#desktop) o [Terminal](Codex.md#terminal).
+- **Claude Code** · [Pestaña Code](Claude-app.md#desktop-app) o [Terminal](Other%20apps.md#claude-code).
 
-Abre un chat nuevo y selecciona **StudioLive 64 Plugin** (en Claude, **Studiolive 64 → ask**). Prueba con **«¿Cómo preparo un micrófono para el ensayo?»** Selecciona el complemento cada vez que preguntes. Comprueba que aparezca **0.2.0** en la aplicación o sigue la verificación de tu guía. Abrir esta página por sí solo no instala el complemento.
+[Otras aplicaciones compatibles](Other%20apps.md#another-app-that-accepts-agent-skills) · [Ayuda](../CONTRIBUTING.md#en-español) · [Qué probamos en la versión 0.2.0](Testing.md)
 
-[Otras aplicaciones compatibles](Other%20apps.md#another-app-that-accepts-agent-skills) · [Ayuda](../CONTRIBUTING.md#en-español) · [Pruebas en la terminal](Testing.md). Aún no probamos esta versión en las aplicaciones web, de escritorio ni de teléfono.
+**¿Ayudas a alguien con la instalación?** Confirma qué aplicación y dispositivo usa. Utiliza solo la descarga y los pasos de la guía correspondiente. Deja que la persona apruebe los cambios en su cuenta. Ayúdala a seleccionar el complemento y comprobar la versión **0.2.0**. Abrir esta página por sí solo no lo instala.
+
+</details>
+
+Después de instalarlo, selecciona el complemento y pregunta **«¿Cómo preparo un micrófono para el ensayo?»**
 
 ## Antes del próximo ensayo
 
-**[Una voz, tres mezclas](Iglesia.md)** · Sigue la voz desde el micrófono hasta la sala, los audífonos y la transmisión. Incluye un diagrama, una primera prueba de nivel y un ensayo con pistas grabadas.
+[Una voz, tres mezclas](Iglesia.md) muestra cómo llega la voz a la sala, a los audífonos y a la transmisión.
 
-[Voces más claras](Iglesia.md#voces-más-claras) · [Prueba de sonido virtual](Iglesia.md#prueba-de-sonido-virtual) · [Monitores](Monitors.md#en-español) · [Preguntas para probar](#preguntas-para-probar)
+[Voces más claras](Iglesia.md#voces-más-claras) · [Prueba de sonido virtual](Iglesia.md#prueba-de-sonido-virtual) · [Monitores](Monitors.md#en-español)
 
 ## ¿Es tu consola?
 
 [![Diagrama de la 64S. El modelo está a la derecha de la pantalla táctil. Los faders de canal están abajo. Abre la foto de PreSonus.](images/64s-controls-es.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445)
 
-Busca **StudioLive 64S** a la derecha de la pantalla. Selecciona cualquiera de los dos dibujos de la consola para ver una foto real de PreSonus. [Panel de control](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_frt_1_nr.png?v=1744353088&width=1445) · [Panel trasero](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445).
+Busca **StudioLive 64S** a la derecha de la pantalla. Toca cualquiera de los dibujos para ver la foto de PreSonus.
 
-**¿Tienes una foto?** Si tu chat acepta imágenes, elige el complemento, adjunta una foto o captura de pantalla y pregunta **«¿Qué significa esto?»**. Acércate para que se lea el nombre del control. Si la guía no cubre ese control, debería indicártelo.
+**¿Dudas sobre un control?** Si tu chat acepta fotos, selecciona el complemento, adjunta una foto de cerca y pregunta «¿Para qué sirve?».
 
 ## Panel trasero
 
 [![Diagrama del panel trasero de la 64S. Dos filas de entradas arriba y salidas Mix debajo. Abre la foto de PreSonus.](images/64s-rear-es.png)](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445)
 
-[Amplía la foto de PreSonus](https://www.presonus.com/cdn/shop/files/2779200404_pre_aud_bck_1_nr.png?v=1768296677&width=1445). El dibujo simplifica el panel. A la izquierda verás el modelo. A la derecha, las dos filas superiores tienen **32 entradas de micrófono o línea**. Debajo están las **16 salidas Mix**. La entrada **1** está en la esquina superior derecha. [Consulta la ficha de la 64S](https://www.presonus.com/products/studiolive-64s-digital-console-mixer).
-
-Prueba con esta pregunta en el chat. **«Si veo 32 entradas, ¿cómo puede mezclar 64 canales?»**
+En la [64S](https://www.presonus.com/products/studiolive-64s-digital-console-mixer), la entrada **1** está arriba a la derecha. Las dos primeras filas tienen **32 entradas de micrófono o línea**. Debajo hay **16 salidas Mix**.
 
 ## Preguntas para probar
 
-> **¿Pueden dos cantantes usar la misma reverberación y escucharla a distintos niveles?**
->
-> Sí. Si cada cantante tiene su propia mezcla de monitores, cada mezcla tiene su propio **retorno de efectos (FX Return)**. Así, uno puede escuchar más reverberación que el otro aunque compartan el mismo efecto.
->
-> [PreSonus Consolas StudioLive Serie III SE — Manual del propietario](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_ES.pdf#page=39) · Sección 5.5.1, punto 5 · Página 39 del PDF, página impresa 35.
+Indica dónde oyes el problema. El complemento no puede escuchar ni controlar tu consola. [El manual de la Serie III SE incluye la 64S](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_ES.pdf#page=5).
 
-[El manual también incluye la 64S en la sección 1.2](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_ES.pdf#page=5).
+<details>
+<summary><strong>¿Pueden dos cantantes usar la misma reverberación y escucharla a distintos niveles?</strong></summary>
 
-Abre una pregunta para leer la respuesta o hazla en tu aplicación. Indica **dónde se oye el problema** — en la sala, en los audífonos de un músico o en la transmisión. El complemento no puede escuchar ni controlar tu consola.
+Sí. Si cada cantante tiene su propia mezcla de monitores, cada mezcla tiene su propio **retorno de efectos (FX Return)**. Así, uno puede escuchar más reverberación que el otro aunque compartan el mismo efecto.
+
+[PreSonus Consolas StudioLive Serie III SE — Manual del propietario](https://www.fmicassets.com/Damroot/Original/10153/OM_StudioLive-Series-III-Console-Mixers_ES.pdf#page=39) · Sección 5.5.1, punto 5 · Página 39 del PDF, página impresa 35.
+
+</details>
 
 <details>
 <summary><strong>Primera instalación · ¿La 64S tiene 64 entradas para conectar micrófonos?</strong></summary>
@@ -109,13 +126,11 @@ Una escena guarda ajustes de mezcla. Para capturar el audio hace falta una sesi�
 
 ## Mantén tu guía al día
 
-El complemento, el firmware de la consola y Universal Control tienen versiones distintas. La guía incluye una selección de manuales y notas de versión. Por ejemplo, [las notas de la versión 4.7](https://www.fmicassets.com/Damroot/Original/10111/UC_4_7_Release_Notes.pdf#page=3) describen un problema con el fader Mono de la 64S que figura entre [las correcciones de la versión 5.0.1](https://www.fmicassets.com/Damroot/Original/10149/Fender_Universal_Control_5_0_1_Release_Notes_v2.pdf#page=3). Ambos documentos están en inglés.
-
-[Consulta las versiones y los manuales](Updates.md#en-español) · [Busca la beta más reciente](https://github.com/solracnyc/studiolive-64s-plugin/releases) · [Cómo instalarla](#cómo-empezar)
+El complemento, el firmware y Universal Control se actualizan por separado. [Versiones y manuales](Updates.md#en-español) · [Descargas](https://github.com/solracnyc/studiolive-64s-plugin/releases) · [Actualizar el complemento](#cómo-empezar)
 
 ## Ayúdanos a mejorar la guía
 
-Si la versión no coincide, falta una fuente o algo no queda claro, [abre un ticket en GitHub](https://github.com/solracnyc/studiolive-64s-plugin/issues/new?template=feedback.yml) en español. Los comentarios son públicos. Evita compartir datos personales o archivos de la consola.
+[Informa de un problema o sugiere una pregunta](https://github.com/solracnyc/studiolive-64s-plugin/issues/new?template=feedback.yml) en español o inglés. Los comentarios son públicos. Evita compartir datos personales o archivos de la consola.
 
 La IA puede equivocarse. Deja los ajustes en vivo en manos del responsable de sonido. En una emergencia, busca ayuda de inmediato.
 
@@ -123,4 +138,4 @@ Iglesias, voluntarios, escuelas y profesionales de audio pueden usar la guía gr
 
 Proyecto independiente de la comunidad. PreSonus y StudioLive son marcas de PreSonus Audio Electronics, Inc.
 
-[Modelos, pruebas y resultados en inglés](Testing.md) · [Seguridad y privacidad en inglés](../SECURITY.md) · [Licencia de uso comunitario](../LICENSE)
+En inglés · [Modelos y resultados](Testing.md) · [Seguridad y privacidad](../SECURITY.md) · [Licencia de uso comunitario](../LICENSE)
